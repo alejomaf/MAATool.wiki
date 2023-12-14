@@ -1,5 +1,3 @@
-# Bienvenidos a la WIKI
-
 Bienvenidos a la Wiki de MAATool, su guía completa para utilizar y aprovechar al máximo la Multi Actor Approach Tool. Esta plataforma está diseñada para proporcionarle toda la información y los recursos necesarios para una buena experiencia con la MAATool.
 
 ---
