@@ -1,5 +1,3 @@
-# Introduction to MAATool
-
 MAATool is a comprehensive platform designed to support teams and stakeholders involved in projects using the multi-actor approach methodology. It aims to streamline collaboration and decision-making by aggregating data from various actors and tracking project performance through customizable Key Performance Indicators (KPIs). This tool helps users manage complex projects by ensuring that the perspectives and contributions of all stakeholders are appropriately represented and analyzed.
 
 The primary goal of MAATool is to provide a flexible and adaptable solution for project management, making it easier to coordinate between various stakeholders, social spaces, and work entities. Its ability to customize indicators and track progress in real time allows users to monitor objectives and make data-driven decisions, enhancing overall project efficiency and accountability.
