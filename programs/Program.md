@@ -13,3 +13,8 @@ To create a new program in MAATool, follow these steps:
     ![Programs View](/programs/assets/go_to_program.png)
 
 # Set up a Program
+
+Once you have created a program, you can set it up by adding stakeholders, work entities, and objectives. This process involves defining the scope, goals, and participants of the program to ensure that everyone is aligned and working towards the same objectives.
+
+We recommend the following steps to set up a program effectively:
+1. **Set up the initial depth** for the work entities. ([What is the depth?](/work-entities/Work-Entity.md#what-is-the-depth))
