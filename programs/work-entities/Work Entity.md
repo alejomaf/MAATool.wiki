@@ -1,4 +1,16 @@
+# How to create a Work Entity?
 
+Work entities are the building blocks of a program. They represent the different levels of work that need to be done to achieve the program's objectives. Work entities can be tasks, actions, milestones, or any other unit of work that contributes to the overall project.
+
+Before creating a program, you need to define the depth of the work entities that will be used in the program. To learn more about depth, refer to the section on [depth configuration](/work-entities/Work-Entity.md#what-is-the-depth).
+
+To create a work entity, follow these steps:
+1. In a program, click on the gray button of the sidebar. This button represent the first level of work entities. In this case, the first level is "Work packages".
+    ![Click on the gray button](/programs/work-entities/assets/create-work-entity/select_work_entity_type_to_create.png)
+2. Click on the "Create new..." button.
+    ![Click on Create](/programs/work-entities/assets/create-work-entity/create_new_work_entity.png)
+3. The only required field is the name of the work entity. Fill in the name and click on "Create". Then you will be redirected to the work entity view with the new work entity created.
+    ![Fill in the name](/programs/work-entities/assets/create-work-entity/work_entity_created.png)
 
 # What is the depth?
 
