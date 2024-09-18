@@ -12,6 +12,25 @@ To create a work entity, follow these steps:
 3. The only required field is the name of the work entity. Fill in the name and click on "Create". Then you will be redirected to the work entity view with the new work entity created.
     ![Fill in the name](/programs/work-entities/assets/create-work-entity/work_entity_created.png)
 
+# What can I do with a Work Entity?
+
+## How to create representative users?
+
+For creating a representative user ([What is a representative user?](/users/User.md#about-users)), follow these steps:
+1. Open the work entity menu, that is in the left side of the sidebar work entity name.
+    ![Open the work entity menu](/programs/work-entities/assets/click_on_work_entity_menu.png)
+2. Click on "Users".
+
+## How to create stakeholders?
+
+For creating stakeholders ([What is a stakeholder?](/stakeholders/Stakeholder.md#about-stakeholders)), follow these steps:
+1. Open the work entity menu, that is in the left side of the sidebar work entity name.
+    ![Open the work entity menu](/programs/work-entities/assets/click_on_work_entity_menu.png)
+2. Click on "Stakeholders".
+    ![Click on Stakeholders](/programs/work-entities/assets/stakeholders-in-work-entity/click_on_stakeholder.png)
+3. Click on the plus icon for opening the submenu. Then click on "Create new representative stakeholder".
+    ![Click on the plus icon](/programs/work-entities/assets/stakeholders-in-work-entity/click_on_create_representative_stakeholder.png)
+
 # What is the depth?
 
 The depth is a tricky concept inside the MAATool. It defines the different levels of work entities inside a program.
@@ -42,7 +61,7 @@ To configure the depth of a program, follow these steps:
 To configure the depth of a work entity, follow these steps:
 
 1. Open the work entity menu, that is in the left side of the sidebar work entity name.
-    ![Open the work entity menu](/programs/work-entities/assets/set-depth-in-work-entity/click_on_work_entity_menu.png)
+    ![Open the work entity menu](/programs/work-entities/assets/click_on_work_entity_menu.png)
 2. Click on the "Configuration" option.
     ![Click on Configuration](/programs/work-entities/assets/set-depth-in-work-entity/click_on_work_entity_configuration.png)
 3. Set the name of the work entity type, the depth will be automatically set to the next number available. This name must be written in plural. Then click on "Create".
