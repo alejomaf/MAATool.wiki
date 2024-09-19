@@ -1,6 +1,7 @@
-# About stakeholders
+# About users
 
-A stakeholder is any person or group of people that represents an interested party in the project. In MAATool, a stakeholder can be:
+Users are the main actors in the system. They can have different types and states. The main types of users are:
 
-- **Private**: A stakeholder created by a Social Space or Program for representational purposes. It is only visible within the Social Space or Program that created it.
-- **Public**: A stakeholder that can be seen by all users in the system. It can be created by any user in the system.
+- **Inactive**: The user has been registered but has not confirmed their account via email.
+- **Representative**: The user has been registered in some capacity but only for representational purposes. This means the user is not a real person but a placeholder for one. By default, the representative user is inactive but can be invited to become an active user on the platform.
+- **Active**: The user has been registered and has confirmed their account via email.
