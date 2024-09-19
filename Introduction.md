@@ -13,3 +13,5 @@ MAATool is intended for project managers, administrators, and all team members i
 MAATool is deployed via Docker Compose, ensuring easy management across development and production environments. It integrates securely with services such as SSL for data protection and provides a robust API to enhance communication between frontend and backend systems.
 
 As you explore this tool, you’ll find that MAATool is designed to adapt to your project's specific needs, making it an essential solution for managing diverse, multi-stakeholder environments.
+
+Next steps: [Getting Started](Getting-Started.md)
