@@ -14,4 +14,4 @@ MAATool is deployed via Docker Compose, ensuring easy management across developm
 
 As you explore this tool, you’ll find that MAATool is designed to adapt to your project's specific needs, making it an essential solution for managing diverse, multi-stakeholder environments.
 
-Next steps: [Getting Started](Getting-Started.md)
+Next steps: [Getting Started](Getting-Started)
